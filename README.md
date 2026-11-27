@@ -1,5 +1,5 @@
 # INM702_COURSEWORK
-Problem Statement
+# Problem Statement
 Building a neural network from scratch to perform classification on the FashionMNIST dataset which consists of 70,000 grayscale 28x28 labeled fashion images. the images are clothing pieces whose labels are represented below:
 0 T-shirt/top
 1 Trouser
